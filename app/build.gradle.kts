@@ -101,7 +101,7 @@ dependencies {
     implementation("net.zetetic:sqlcipher-android:4.22.0")
     implementation("androidx.sqlite:sqlite:2.7.0")
     implementation("com.batoulapps.adhan:adhan:1.2.1")
-    implementation("org.bouncycastle:bcprov-jdk18on:1.83")
+    implementation("org.bouncycastle:bcprov-jdk18on:1.87")
     debugImplementation("androidx.compose.ui:ui-tooling")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
     testImplementation("junit:junit:4.13.2")
