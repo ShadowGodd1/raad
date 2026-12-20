@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Raad Horizon final adaptive launcher foreground: orange sun over the road, charcoal lanes. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Sun -->
+    <path android:fillColor="#FE8901" android:pathData="M54,49.41 m-15.93,0 a15.93,15.93 0 1,0 31.86,0 a15.93,15.93 0 1,0 -31.86,0 Z"/>
+    <!-- Outer charcoal-grey shoulders of the road -->
+    <path android:fillColor="#2D2D2D" android:pathData="M54,54.27 L13.6,88.6 L23.4,88.6 Z"/>
+    <path android:fillColor="#2D2D2D" android:pathData="M54,54.27 L84.6,88.6 L94.4,88.6 Z"/>
+    <!-- Centre orange lane -->
+    <path android:fillColor="#FE8901" android:pathData="M54,54.27 L47.8,88.6 L60.2,88.6 Z"/>
+    <!-- Charcoal lanes between the orange lane and the shoulders (cover the lower sun) -->
+    <path android:fillColor="#111111" android:pathData="M54,54.27 L23.4,88.6 L47.8,88.6 Z"/>
+    <path android:fillColor="#111111" android:pathData="M54,54.27 L60.2,88.6 L84.6,88.6 Z"/>
+</vector>

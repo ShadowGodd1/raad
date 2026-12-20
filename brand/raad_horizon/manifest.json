@@ -1,0 +1,17 @@
+{
+  "brand": "Raad",
+  "concept": "Horizon",
+  "source_master": "raad_horizon_perfect_app_icon.png",
+  "white_outer_field_removed": true,
+  "sizes": [
+    1024,
+    512,
+    192,
+    180,
+    128,
+    96,
+    64,
+    48,
+    32
+  ]
+}

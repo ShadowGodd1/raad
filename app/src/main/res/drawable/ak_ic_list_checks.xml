@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Raad custom icon "list-checks" (original artwork for Raad by Adnan Mohamud). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M10.0,2.6 h4.0 a1.2,1.2 0 0 1 1.2,1.2 v0.8000000000000003 a1.2,1.2 0 0 1 -1.2,1.2 h-4.0 a1.2,1.2 0 0 1 -1.2,-1.2 v-0.8000000000000003 a1.2,1.2 0 0 1 1.2,-1.2 Z M7.0,4.6 h10.0 a2.6,2.6 0 0 1 2.6,2.6 v11.2 a2.6,2.6 0 0 1 -2.6,2.6 h-10.0 a2.6,2.6 0 0 1 -2.6,-2.6 v-11.2 a2.6,2.6 0 0 1 2.6,-2.6 Z M8.2 11l1.5 1.5 2.6-3 M8.2 16.4l1.5 1.5 2.6-3 M14.6 11.4h2.4 M14.6 16.8h2.4"/>
+</vector>

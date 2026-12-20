@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_bg" android:orientation="vertical" android:padding="16dp">
+    <TextView android:id="@+id/tv_date" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Raad" android:textColor="#A8490F" android:textSize="11sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:contentDescription="Raad daily overview" />
+    <TextView android:id="@+id/tv_lock" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:text="" android:textColor="#242321" android:textSize="16sp" android:textStyle="bold" android:maxLines="1" />
+    <TextView android:id="@+id/tv_overview" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:text="" android:textColor="#242321" android:textSize="13sp" android:lineSpacingExtra="3dp" android:maxLines="4" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+        android:text="Raad · local-only · tap to open" android:textColor="#6B655D" android:textSize="10sp" android:maxLines="1" />
+</LinearLayout>

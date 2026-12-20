@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Raad original hero illustration: sunrise over dunes with birds. Used softly inside the Next prayer feature card. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="170dp" android:height="128dp" android:viewportWidth="170" android:viewportHeight="128">
+    <path android:fillColor="#00000000" android:strokeColor="#F47A1F" android:strokeAlpha="0.30" android:strokeWidth="1.4"
+        android:pathData="M116,16 a36,36 0 1,0 0.1,0 Z"/>
+    <path android:fillColor="#F47A1F" android:fillAlpha="0.42"
+        android:pathData="M116,50 m-27,0 a27,27 0 1,0 54,0 a27,27 0 1,0 -54,0 Z"/>
+    <path android:fillColor="#F47A1F" android:fillAlpha="0.26"
+        android:pathData="M0,96 C28,82 56,92 84,88 C112,84 134,72 170,86 L170,128 L0,128 Z"/>
+    <path android:fillColor="#F47A1F" android:fillAlpha="0.20"
+        android:pathData="M0,112 C38,100 78,110 118,102 C140,98 154,100 170,104 L170,128 L0,128 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#F47A1F" android:strokeAlpha="0.42" android:strokeWidth="1.6"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M42,38 q6,-6 12,0 q6,-6 12,0 M74,26 q4,-4 8,0 q4,-4 8,0"/>
+</vector>

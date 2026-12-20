@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="new_fragment" android:enabled="true" android:icon="@drawable/ic_lucide_feather"
+        android:shortcutShortLabel="@string/shortcut_new_fragment" android:shortcutLongLabel="@string/shortcut_new_fragment_long">
+        <intent android:action="com.adnan.akos.NEW_FRAGMENT" android:targetPackage="com.adnan.akos" android:targetClass="com.adnan.akos.MainActivity" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut android:shortcutId="new_task" android:enabled="true" android:icon="@drawable/ic_lucide_circle_plus"
+        android:shortcutShortLabel="@string/shortcut_new_task" android:shortcutLongLabel="@string/shortcut_new_task_long">
+        <intent android:action="com.adnan.akos.NEW_TASK" android:targetPackage="com.adnan.akos" android:targetClass="com.adnan.akos.MainActivity" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut android:shortcutId="today_journal" android:enabled="true" android:icon="@drawable/ic_lucide_notebook_pen"
+        android:shortcutShortLabel="@string/shortcut_today_journal" android:shortcutLongLabel="@string/shortcut_today_journal_long">
+        <intent android:action="com.adnan.akos.TODAY_JOURNAL" android:targetPackage="com.adnan.akos" android:targetClass="com.adnan.akos.MainActivity" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+</shortcuts>

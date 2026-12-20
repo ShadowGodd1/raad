@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Raad custom icon "sparkles" (original artwork for Raad by Adnan Mohamud). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M10,4 C11.68,8.32 11.68,8.32 16,10 C11.68,11.68 11.68,11.68 10,16 C8.32,11.68 8.32,11.68 4,10 C8.32,8.32 8.32,8.32 10,4 Z"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M18,13.799999999999999 C18.728,15.671999999999999 18.728,15.671999999999999 20.6,16.4 C18.728,17.128 18.728,17.128 18,19.0 C17.272,17.128 17.272,17.128 15.4,16.4 C17.272,15.671999999999999 17.272,15.671999999999999 18,13.799999999999999 Z"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M16.5,5.4 a1.1,1.1 0 1,0 2.2,0 a1.1,1.1 0 1,0 -2.2,0 Z"/>
+</vector>

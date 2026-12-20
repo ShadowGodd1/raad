@@ -1,0 +1,54 @@
+name: Feature request
+description: Suggest an improvement that fits Raad's offline, private design
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Raad is offline-only by design: no accounts, cloud sync, analytics, ads, WebViews, remote AI or `INTERNET` permission. Requests that need a server or network access are out of scope.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the need or friction you are experiencing, not only the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Home
+        - Journal
+        - Spiritual / prayer
+        - Tasks
+        - Habits, routines, goals
+        - Progress
+        - Settings / security / backup
+        - Design / accessibility
+        - Language / Somali
+        - Widgets / shortcuts
+        - Docs / tooling / CI
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: This keeps the app fully offline and preserves existing data.
+          required: true
+        - label: I searched existing issues and this is not a duplicate.
+          required: true

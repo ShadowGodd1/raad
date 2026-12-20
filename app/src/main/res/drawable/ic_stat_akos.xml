@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Raad notification small icon: white rising sun and open road. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M12,10.2 m-5.4,0 a5.4,5.4 0 1,0 10.8,0 a5.4,5.4 0 1,0 -10.8,0 Z"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M12,8.4 L3.2,20.2 L7.6,20.2 Z M12,8.4 L9.6,20.2 L14.4,20.2 Z M12,8.4 L16.4,20.2 L20.8,20.2 Z"/>
+</vector>

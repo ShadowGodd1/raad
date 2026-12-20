@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Raad custom icon "trending-up" (original artwork for Raad by Adnan Mohamud). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M3.6 3.8v15.6a.8.8 0 0 0 .8.8h16.2 M7.2 15.8l3.6-4.2 2.8 2.4 4.8-6.2 M15.2 7.8h3.2v3.2"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M19.2,16.1 C19.62,17.18 19.62,17.18 20.7,17.6 C19.62,18.020000000000003 19.62,18.020000000000003 19.2,19.1 C18.779999999999998,18.020000000000003 18.779999999999998,18.020000000000003 17.7,17.6 C18.779999999999998,17.18 18.779999999999998,17.18 19.2,16.1 Z"/>
+</vector>

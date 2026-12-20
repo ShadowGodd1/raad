@@ -1,0 +1,28 @@
+# Gradle and Android Studio
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+*.hprof
+
+# Secrets and signing material (never commit these)
+keystore/
+*.jks
+*.keystore
+keystore.properties
+.env
+
+# Build outputs and release binaries live outside git; attach them to GitHub Releases
+dist/
+*.apk
+*.aab
+
+# Logs and OS clutter
+*.log
+.DS_Store
+Thumbs.db

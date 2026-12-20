@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Raad custom icon "archive" (original artwork for Raad by Adnan Mohamud). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M5.1,4 h13.8 a1.5,1.5 0 0 1 1.5,1.5 v1.4000000000000004 a1.5,1.5 0 0 1 -1.5,1.5 h-13.8 a1.5,1.5 0 0 1 -1.5,-1.5 v-1.4000000000000004 a1.5,1.5 0 0 1 1.5,-1.5 Z M5.2 8.4v9.8a2 2 0 0 0 2 2h9.6a2 2 0 0 0 2-2V8.4 M9.6 12.6h4.8"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M12,14.899999999999999 C12.42,15.979999999999999 12.42,15.979999999999999 13.5,16.4 C12.42,16.82 12.42,16.82 12,17.9 C11.58,16.82 11.58,16.82 10.5,16.4 C11.58,15.979999999999999 11.58,15.979999999999999 12,14.899999999999999 Z"/>
+</vector>

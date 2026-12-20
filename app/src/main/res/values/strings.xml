@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Raad</string>
+    <string name="widget_overview_desc">Daily Overview — date and task, prayer and habit completion</string>
+    <string name="widget_prayer_desc">Prayer — next prayer name, time and countdown</string>
+    <string name="widget_quick_desc">Quick Capture — new fragment and today\'s journal entry</string>
+    <string name="shortcut_new_fragment">New fragment</string>
+    <string name="shortcut_new_fragment_long">Capture a new fragment in Raad</string>
+    <string name="shortcut_new_task">New task</string>
+    <string name="shortcut_new_task_long">Create a new task in Raad</string>
+    <string name="shortcut_today_journal">Today\'s journal</string>
+    <string name="shortcut_today_journal_long">Write today\'s journal entry</string>
+</resources>
